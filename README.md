@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/biswal-prem-5677/Coding-Journey/main/assets/banner.svg" alt="Coding Journey" width="100%"/></p>
+
 # 🚀 Coding-Journey
 
 A **structured, system-driven repository** documenting my journey to mastering:
